@@ -6,7 +6,6 @@ import {
   Play,
   Heart,
   Share2,
-  Download,
   Settings,
   Volume2,
   Maximize2,
@@ -23,10 +22,7 @@ import {
   ChevronUp,
   Clock,
   Bookmark,
-  Bell,
-  MoreHorizontal,
   Search,
-  Filter,
 } from "lucide-react";
 import { toast } from "react-toastify";
 

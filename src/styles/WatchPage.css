@@ -1,4 +1,6 @@
-
+/* ═══════════════════════════════════════════════════════
+   WatchPage.css — Cinematic Dark Anime Theme
+═══════════════════════════════════════════════════════ */
 @import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@700;900&family=Noto+Sans+JP:wght@400;700&display=swap");
 
 /* ── Root Variables ── */
@@ -448,13 +450,9 @@
     opacity: 1;
   }
   100% {
-    opacity: 0;
-    transform: translate(
-        calc(cos(calc(var(--i) * 45deg)) * 50px),
-        calc(sin(calc(var(--i) * 45deg)) * -50px)
-      )
-      scale(1.2);
-  }
+  opacity: 0;
+  transform: rotate(calc(var(--i) * 45deg)) translate(50px) scale(1.2);
+}
 }
 
 /* ══════════════════
@@ -1441,53 +1439,563 @@
   }
 }
 
-/* ══════════════════
-   RESPONSIVE
-══════════════════ */
-@media (max-width: 1100px) {
+/* ══════════════════════════════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+   1. Large Laptop   1280px+          → 2-col layout (default)
+   2. Laptop         1024px–1279px    → 2-col, narrower sidebar
+   3. Tablet Land    768px–1023px     → 1-col, sidebar below
+   4. Tablet Port    600px–767px      → 1-col, compact layout
+   5. Phone Large    480px–599px      → 1-col, stack action btns
+   6. Phone Small    <480px           → minimal, hide non-essentials
+══════════════════════════════════════════════════════════════ */
+
+/* ── 1. Laptop (1024px – 1279px) ── */
+@media (max-width: 1279px) and (min-width: 1024px) {
   .wp-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 300px;
+    gap: 18px;
+    padding: 80px 18px 50px;
   }
   .wp-sidebar {
-    position: static;
-    max-height: 500px;
+    top: 72px;
   }
-}
-@media (max-width: 768px) {
-  .wp-layout {
-    padding: 70px 12px 40px;
-    gap: 16px;
+  .wp-more-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   }
   .wp-info-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+}
+
+/* ── 2. Tablet Landscape (768px – 1023px) ── */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .wp-layout {
+    grid-template-columns: 1fr;
+    padding: 76px 18px 50px;
+    gap: 18px;
+  }
+
+  /* Sidebar goes below main content, horizontal episode strip */
+  .wp-sidebar {
+    position: static;
+    max-height: 400px;
+    border-radius: 14px;
+  }
+
+  /* Info grid 2 cols on tablet */
+  .wp-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Action bar stays row */
+  .wp-action-bar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* More anime grid bigger cards */
+  .wp-more-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 14px;
+  }
+
+  /* Share modal grid 2 col */
+  .wp-share-platforms {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Header */
+  .wp-header {
+    padding: 12px 18px;
+  }
+}
+
+/* ── 3. Tablet Portrait (600px – 767px) ── */
+@media (max-width: 767px) and (min-width: 600px) {
+  .wp-layout {
+    grid-template-columns: 1fr;
+    padding: 72px 14px 40px;
+    gap: 16px;
+  }
+
+  .wp-sidebar {
+    position: static;
+    max-height: 380px;
+  }
+
+  /* Header compact */
+  .wp-header {
+    padding: 10px 16px;
+    gap: 10px;
+  }
+  .wp-header-ep {
+    display: none;
+  }
+
+  /* Back button shorter */
+  .wp-back {
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+
+  /* Action bar wraps */
+  .wp-action-bar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .wp-action-left,
+  .wp-action-right {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  /* Action button labels shrink */
+  .wp-action-btn {
+    padding: 7px 12px;
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  /* Episode meta stacks */
+  .wp-ep-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .wp-ep-title {
+    font-size: 15px;
+  }
+
+  /* Info card compact */
+  .wp-info-card {
+    padding: 14px;
+    gap: 14px;
+  }
+  .wp-info-img {
+    width: 80px;
+    height: 112px;
+  }
+  .wp-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .wp-info-title {
+    font-size: 14px;
+  }
+
+  /* More anime */
+  .wp-more-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 12px;
+  }
+  .wp-more-info h4 {
+    font-size: 12px;
+  }
+
+  /* Share modal full width */
+  .wp-share-modal {
+    max-width: 100%;
+    padding: 20px 16px;
+  }
+  .wp-share-platforms {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Upload modal */
+  .wp-upload-modal {
+    max-width: 100%;
+    padding: 20px 16px;
+  }
+}
+
+/* ── 4. Phone Large (480px – 599px) ── */
+@media (max-width: 599px) and (min-width: 480px) {
+  .wp-layout {
+    grid-template-columns: 1fr;
+    padding: 68px 12px 36px;
+    gap: 14px;
+  }
+
+  .wp-sidebar {
+    position: static;
+    max-height: 360px;
+  }
+
+  /* Header */
+  .wp-header {
+    padding: 9px 12px;
+    gap: 8px;
+  }
+  .wp-header-ep {
+    display: none;
+  }
+  .wp-back {
+    padding: 7px 10px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .wp-hbtn {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Action bar stacks into 2 rows */
   .wp-action-bar {
     flex-direction: column;
     align-items: flex-start;
+    gap: 8px;
+    padding: 10px 0;
   }
-  .wp-more-grid {
-    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  .wp-action-left,
+  .wp-action-right {
+    gap: 6px;
+    flex-wrap: wrap;
   }
-  .wp-share-platforms {
-    grid-template-columns: 1fr;
+  .wp-action-btn {
+    padding: 7px 10px;
+    font-size: 12px;
+    gap: 4px;
   }
-}
-@media (max-width: 480px) {
-  .wp-header {
-    padding: 10px 14px;
-  }
-  .wp-header-anime {
+  .wp-action-btn span {
     display: none;
+  } /* icon only on small phone */
+  .wp-action-btn.like span,
+  .wp-action-btn.fav span {
+    display: block;
+  } /* keep Favorite and like count */
+
+  /* Ep meta */
+  .wp-ep-meta {
+    flex-direction: column;
+    gap: 6px;
   }
+  .wp-ep-title {
+    font-size: 14px;
+  }
+  .wp-ep-stats {
+    gap: 10px;
+  }
+  .wp-ep-stats span {
+    font-size: 12px;
+  }
+
+  /* Info card column */
   .wp-info-card {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    padding: 14px;
+    gap: 12px;
+  }
+  .wp-info-img {
+    width: 90px;
+    height: 126px;
+  }
+  .wp-info-badges {
+    justify-content: center;
   }
   .wp-info-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
   }
+  .wp-info-title {
+    font-size: 14px;
+  }
+
+  /* Comments */
+  .wp-comment-input-row {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .wp-comment-input {
+    font-size: 13px;
+  }
+  .wp-comment-post {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  /* More anime */
+  .wp-more-grid {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+    gap: 10px;
+  }
+  .wp-more-info {
+    padding: 8px 10px;
+  }
+  .wp-more-info h4 {
+    font-size: 11px;
+  }
+
+  /* Section title */
+  .wp-section-title {
+    font-size: 14px;
+  }
+
+  /* Share/Upload modal */
+  .wp-share-modal,
+  .wp-upload-modal {
+    max-width: calc(100vw - 24px);
+    padding: 18px 14px;
+    border-radius: 16px;
+  }
+  .wp-share-platforms {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .wp-modal-header h3 {
+    font-size: 15px;
+  }
+}
+
+/* ── 5. Phone Small (< 480px) ── */
+@media (max-width: 479px) {
+  .wp-layout {
+    grid-template-columns: 1fr;
+    padding: 64px 10px 30px;
+    gap: 12px;
+  }
+
+  .wp-sidebar {
+    position: static;
+    max-height: 340px;
+  }
+
+  /* Header — very compact */
+  .wp-header {
+    padding: 8px 10px;
+    gap: 6px;
+  }
+  .wp-header-anime {
+    display: none;
+  }
+  .wp-header-ep {
+    display: none;
+  }
+  .wp-back {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+  .wp-hbtn {
+    width: 30px;
+    height: 30px;
+  }
+
+  /* Video player */
+  .wp-player-wrap {
+    border-radius: 10px;
+  }
+  .wp-big-play {
+    font-size: 56px;
+  }
+  .wp-placeholder-content p {
+    font-size: 13px;
+  }
+  .wp-upload-trigger {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+
+  /* Action bar — icon-only pills */
+  .wp-action-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 0;
+  }
+  .wp-action-left,
+  .wp-action-right {
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .wp-action-btn {
+    padding: 6px 10px;
+    font-size: 11px;
+    gap: 4px;
+    border-radius: 20px;
+  }
+  /* Hide text labels, keep icons */
+  .wp-action-btn span {
+    display: none;
+  }
+  /* Keep Favorite label and like count visible */
+  .wp-action-btn.fav span {
+    display: block;
+  }
+  .wp-action-btn.like span {
+    display: block;
+  }
+
+  /* Ep meta */
   .wp-ep-meta {
     flex-direction: column;
+    gap: 6px;
+    padding: 10px 0 6px;
+  }
+  .wp-ep-title {
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+  .wp-ep-stats {
+    gap: 8px;
+  }
+  .wp-ep-stats span {
+    font-size: 11px;
+  }
+  .wp-desc-toggle {
+    font-size: 12px;
+  }
+  .wp-desc p {
+    font-size: 13px;
+  }
+
+  /* Info card — fully stacked */
+  .wp-info-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 12px;
+    gap: 10px;
+  }
+  .wp-info-img {
+    width: 80px;
+    height: 112px;
+  }
+  .wp-info-title {
+    font-size: 13px;
+  }
+  .wp-info-jp {
+    font-size: 11px;
+  }
+  .wp-info-badges {
+    justify-content: center;
+    gap: 6px;
+  }
+  .wp-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+  .wp-info-item {
+    padding: 6px 8px;
+  }
+  .wp-info-item span {
+    font-size: 9px;
+  }
+  .wp-info-item strong {
+    font-size: 12px;
+  }
+
+  /* Comments */
+  .wp-comment-input-row {
+    padding: 8px 10px;
+    gap: 7px;
+  }
+  .wp-comment-avatar {
+    font-size: 18px;
+  }
+  .wp-comment-input {
+    font-size: 12px;
+  }
+  .wp-comment-post {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+  .wp-comment-body p {
+    font-size: 12px;
+  }
+  .wp-section-title {
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  /* Sidebar episode list */
+  .wp-ep-item {
+    padding: 6px 8px;
+    gap: 8px;
+  }
+  .wp-ep-thumb {
+    width: 36px;
+    height: 24px;
+    font-size: 10px;
+  }
+  .wp-ep-text strong {
+    font-size: 11px;
+  }
+  .wp-ep-text span {
+    font-size: 10px;
+  }
+  .wp-ep-now {
+    font-size: 9px;
+    padding: 1px 5px;
+  }
+
+  /* More anime — 2 fixed columns on tiny phone */
+  .wp-more-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .wp-more-info {
+    padding: 7px 8px;
+  }
+  .wp-more-info h4 {
+    font-size: 11px;
+  }
+  .wp-more-jp {
+    font-size: 9px;
+  }
+  .wp-more-meta {
+    font-size: 11px;
+    gap: 6px;
+  }
+  .wp-more-play {
+    width: 34px;
+    height: 34px;
+  }
+
+  /* Related sidebar items */
+  .wp-related-item img {
+    width: 46px;
+    height: 66px;
+  }
+  .wp-related-info h4 {
+    font-size: 12px;
+  }
+
+  /* Modals — full width */
+  .wp-share-modal,
+  .wp-upload-modal {
+    max-width: calc(100vw - 20px);
+    padding: 16px 12px;
+    border-radius: 14px;
+  }
+  .wp-modal-header {
+    margin-bottom: 16px;
+  }
+  .wp-modal-header h3 {
+    font-size: 14px;
+  }
+  .wp-share-platforms {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .wp-share-btn {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  .wp-upload-modal .wp-file-drop {
+    padding: 28px 14px;
+  }
+  .wp-yt-input {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+
+  /* Options panel */
+  .wp-options-panel {
+    flex-direction: column;
+    gap: 12px;
+    right: 8px;
+    bottom: 60px;
   }
 }

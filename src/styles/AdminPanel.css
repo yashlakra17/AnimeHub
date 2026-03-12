@@ -3,7 +3,7 @@
   min-height: 100vh;
   background: linear-gradient(135deg, #0f0f23 0%, #1a0033 50%, #0a0a15 100%);
   color: #ffffff;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
 /* ========== ADMIN AUTHENTICATION OVERLAY ========== */
@@ -21,14 +21,18 @@
 }
 
 .admin-auth-container {
-  background: linear-gradient(135deg, rgba(26, 26, 46, 0.95), rgba(42, 42, 66, 0.85));
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 46, 0.95),
+    rgba(42, 42, 66, 0.85)
+  );
   border: 2px solid rgba(102, 126, 234, 0.5);
   border-radius: 20px;
   padding: 50px;
   width: 100%;
   max-width: 550px;
   max-height: calc(100vh - 40px);
-  box-shadow: 
+  box-shadow:
     0 25px 60px rgba(0, 0, 0, 0.8),
     0 0 60px rgba(102, 126, 234, 0.3),
     inset 0 1px 0 rgba(255, 255, 255, 0.1);
@@ -59,22 +63,18 @@
   }
 }
 
-/* Custom scrollbar for auth container */
 .admin-auth-container::-webkit-scrollbar {
   width: 8px;
 }
-
 .admin-auth-container::-webkit-scrollbar-track {
   background: rgba(102, 126, 234, 0.1);
   border-radius: 10px;
 }
-
 .admin-auth-container::-webkit-scrollbar-thumb {
   background: linear-gradient(180deg, #667eea, #f093fb);
   border-radius: 10px;
   border: 2px solid rgba(102, 126, 234, 0.2);
 }
-
 .admin-auth-container::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(180deg, #f093fb, #667eea);
 }
@@ -197,7 +197,11 @@
 }
 
 .admin-form-input {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15), rgba(240, 147, 251, 0.08));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.15),
+    rgba(240, 147, 251, 0.08)
+  );
   border: 2px solid rgba(102, 126, 234, 0.3);
   color: #ffffff;
   padding: 14px 16px;
@@ -210,8 +214,12 @@
 
 .admin-form-input:focus {
   border-color: #667eea;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.25), rgba(240, 147, 251, 0.15));
-  box-shadow: 
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.25),
+    rgba(240, 147, 251, 0.15)
+  );
+  box-shadow:
     0 0 25px rgba(102, 126, 234, 0.4),
     inset 0 1px 2px rgba(255, 255, 255, 0.1);
   transform: translateY(-2px);
@@ -226,7 +234,6 @@
   display: flex;
   align-items: center;
 }
-
 .admin-password-container .admin-form-input {
   width: 100%;
   padding-right: 40px;
@@ -245,7 +252,6 @@
   padding: 8px;
   transition: color 0.3s ease;
 }
-
 .admin-password-toggle:hover {
   color: #667eea;
 }
@@ -253,7 +259,11 @@
 /* ========== ADMIN IMAGE UPLOAD ========== */
 .admin-image-upload-area {
   position: relative;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.12), rgba(240, 147, 251, 0.08));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.12),
+    rgba(240, 147, 251, 0.08)
+  );
   border: 2px dashed rgba(102, 126, 234, 0.4);
   border-radius: 14px;
   padding: 40px 30px;
@@ -271,7 +281,11 @@
 
 .admin-image-upload-area:hover {
   border-color: rgba(240, 147, 251, 0.7);
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.12));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.12)
+  );
   box-shadow: 0 0 30px rgba(102, 126, 234, 0.2);
   transform: translateY(-3px);
 }
@@ -288,22 +302,18 @@
   cursor: pointer;
   color: #667eea;
 }
-
 .admin-upload-label svg {
   transition: all 0.3s ease;
 }
-
 .admin-image-upload-area:hover .admin-upload-label svg {
   color: #f093fb;
   transform: scale(1.1);
 }
-
 .admin-upload-label p {
   margin: 0;
   font-weight: 600;
   font-size: 14px;
 }
-
 .admin-upload-hint {
   font-size: 12px;
   color: #7a7a8e;
@@ -314,17 +324,19 @@
   border: 2px solid rgba(102, 126, 234, 0.4);
   border-radius: 12px;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   width: 100%;
 }
-
 .admin-profile-preview img {
   width: 100%;
   height: 250px;
   object-fit: cover;
   display: block;
 }
-
 .admin-profile-preview p {
   padding: 12px;
   text-align: center;
@@ -346,24 +358,21 @@
   transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
   margin-top: 15px;
   letter-spacing: 0.5px;
-  box-shadow: 
+  box-shadow:
     0 10px 30px rgba(102, 126, 234, 0.3),
     0 0 20px rgba(240, 147, 251, 0.2);
   position: relative;
   overflow: hidden;
 }
-
 .admin-auth-submit-btn:hover:not(:disabled) {
   transform: translateY(-4px);
-  box-shadow: 
+  box-shadow:
     0 15px 40px rgba(102, 126, 234, 0.5),
     0 0 30px rgba(240, 147, 251, 0.4);
 }
-
 .admin-auth-submit-btn:active:not(:disabled) {
   transform: translateY(-2px);
 }
-
 .admin-auth-submit-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
@@ -399,19 +408,26 @@
   transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
   letter-spacing: 0.5px;
 }
-
 .admin-auth-toggle-btn:hover {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.15),
+    rgba(240, 147, 251, 0.1)
+  );
   color: #f093fb;
   border-color: #f093fb;
-  box-shadow: 
+  box-shadow:
     0 0 20px rgba(102, 126, 234, 0.3),
     inset 0 0 10px rgba(240, 147, 251, 0.1);
   transform: translateY(-2px);
 }
 
 .admin-auth-info {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.15),
+    rgba(240, 147, 251, 0.1)
+  );
   border: 2px solid rgba(102, 126, 234, 0.3);
   border-radius: 12px;
   padding: 25px;
@@ -428,20 +444,17 @@
   text-transform: uppercase;
   letter-spacing: 1px;
 }
-
 .admin-info-text {
   font-size: 13px;
   color: #c5c5d9;
   margin: 6px 0;
-  font-family: 'Courier New', monospace;
+  font-family: "Courier New", monospace;
   line-height: 1.6;
 }
-
 .admin-info-text strong {
   color: #667eea;
   font-weight: 700;
 }
-
 .admin-info-hint {
   font-size: 11px;
   color: #7a7a8e;
@@ -458,19 +471,16 @@
   margin-top: 10px;
   animation: slideDown 0.3s ease-out;
 }
-
 .admin-image-hash-status.success {
   background: rgba(16, 185, 129, 0.15);
   border: 1px solid rgba(16, 185, 129, 0.4);
   color: #86efac;
 }
-
 .admin-image-hash-status.error {
   background: rgba(239, 68, 68, 0.15);
   border: 1px solid rgba(239, 68, 68, 0.4);
   color: #fca5a5;
 }
-
 .admin-image-hash-status.info {
   background: rgba(59, 130, 246, 0.15);
   border: 1px solid rgba(59, 130, 246, 0.4);
@@ -478,13 +488,16 @@
 }
 
 .admin-info-demo {
-  background: linear-gradient(135deg, rgba(245, 87, 108, 0.15), rgba(102, 126, 234, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(245, 87, 108, 0.15),
+    rgba(102, 126, 234, 0.1)
+  );
   border: 1px solid rgba(102, 126, 234, 0.3);
   border-radius: 8px;
   padding: 12px;
   margin-top: 12px;
 }
-
 .admin-info-demo-title {
   font-size: 12px;
   font-weight: 700;
@@ -497,7 +510,11 @@
   position: sticky;
   top: 0;
   z-index: 50;
-  background: linear-gradient(180deg, rgba(15, 15, 35, 0.95) 0%, rgba(26, 26, 46, 0.9) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(15, 15, 35, 0.95) 0%,
+    rgba(26, 26, 46, 0.9) 100%
+  );
   backdrop-filter: blur(10px);
   border-bottom: 2px solid;
   border-image: linear-gradient(90deg, #667eea, #f093fb) 1;
@@ -524,7 +541,11 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.1)
+  );
   border: 2px solid rgba(102, 126, 234, 0.3);
   color: #667eea;
   padding: 0.75rem 1.25rem;
@@ -534,7 +555,6 @@
   transition: all 0.3s ease;
   white-space: nowrap;
 }
-
 .back-btn:hover {
   background: linear-gradient(135deg, #667eea, #f093fb);
   color: white;
@@ -563,7 +583,11 @@
   align-items: center;
   gap: 0.75rem;
   padding: 0.75rem 1.5rem;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   border: 1px solid rgba(102, 126, 234, 0.3);
   border-radius: 8px;
 }
@@ -572,7 +596,6 @@
   color: #b0b0c4;
   font-size: 14px;
 }
-
 .stat-value {
   color: #f093fb;
   font-weight: bold;
@@ -584,7 +607,11 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   border: 1px solid rgba(102, 126, 234, 0.3);
   border-radius: 8px;
   padding: 8px 12px;
@@ -614,7 +641,6 @@
   transition: all 0.3s ease;
   white-space: nowrap;
 }
-
 .admin-logout-btn:hover {
   background: rgba(245, 87, 108, 0.15);
   border-color: #f5576c;
@@ -638,17 +664,14 @@
   box-shadow: 0 20px 60px rgba(4, 169, 104, 0.3);
   animation: slideDown 0.3s ease-out;
 }
-
 .success-icon {
   font-size: 24px;
   font-weight: bold;
 }
-
 .success-message p {
   margin: 0;
   font-size: 14px;
 }
-
 .animate-slideDown {
   animation: slideDown 0.3s ease-out;
 }
@@ -661,6 +684,11 @@
   margin: 2rem auto;
   padding: 0 2rem;
   border-bottom: 2px solid rgba(102, 126, 234, 0.2);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.admin-tabs::-webkit-scrollbar {
+  display: none;
 }
 
 .tab-button {
@@ -678,12 +706,12 @@
   gap: 0.5rem;
   position: relative;
   bottom: -2px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
-
 .tab-button:hover {
   color: #f093fb;
 }
-
 .tab-button.active {
   color: #f093fb;
   border-bottom-color: #f093fb;
@@ -721,16 +749,18 @@
 .empty-state {
   text-align: center;
   padding: 4rem 2rem;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   border: 2px dashed rgba(102, 126, 234, 0.3);
   border-radius: 12px;
 }
-
 .empty-icon {
   font-size: 64px;
   margin-bottom: 1rem;
 }
-
 .empty-state p {
   color: #b0b0c4;
   font-size: 16px;
@@ -739,7 +769,11 @@
 
 /* ========== ANIME TABLE ========== */
 .anime-table-wrapper {
-  background: linear-gradient(135deg, rgba(26, 26, 46, 0.6), rgba(42, 42, 66, 0.4));
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 46, 0.6),
+    rgba(42, 42, 66, 0.4)
+  );
   border: 2px solid rgba(102, 126, 234, 0.2);
   border-radius: 12px;
   overflow: hidden;
@@ -749,12 +783,14 @@
   width: 100%;
   border-collapse: collapse;
 }
-
 .anime-table thead {
-  background: linear-gradient(90deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    90deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.1)
+  );
   border-bottom: 2px solid rgba(102, 126, 234, 0.3);
 }
-
 .anime-table th {
   padding: 1.5rem;
   text-align: left;
@@ -764,16 +800,13 @@
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
-
 .anime-row {
   border-bottom: 1px solid rgba(102, 126, 234, 0.1);
   transition: all 0.3s ease;
 }
-
 .anime-row:hover {
   background: rgba(102, 126, 234, 0.1);
 }
-
 .anime-table td {
   padding: 1.5rem;
   color: #b0b0c4;
@@ -784,13 +817,11 @@
   display: flex;
   align-items: center;
 }
-
 .title-content {
   display: flex;
   gap: 1rem;
   align-items: flex-start;
 }
-
 .anime-thumbnail {
   width: 50px;
   height: 70px;
@@ -798,20 +829,22 @@
   object-fit: cover;
   border: 1px solid rgba(102, 126, 234, 0.3);
 }
-
 .anime-cell-title {
   font-weight: 600;
   color: #ffffff;
   margin-bottom: 0.25rem;
 }
-
 .anime-cell-desc {
   color: #7a7a8e;
   font-size: 12px;
 }
 
 .rating-badge {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.1)
+  );
   padding: 0.4rem 0.8rem;
   border-radius: 6px;
   color: #f093fb;
@@ -835,18 +868,15 @@
   align-items: center;
   justify-content: center;
 }
-
 .btn-icon:hover {
   background: rgba(102, 126, 234, 0.2);
   border-color: #667eea;
   transform: scale(1.1);
 }
-
 .btn-icon.delete-btn {
   color: #f5576c;
   border-color: rgba(245, 87, 108, 0.3);
 }
-
 .btn-icon.delete-btn:hover {
   background: rgba(245, 87, 108, 0.2);
   border-color: #f5576c;
@@ -854,7 +884,11 @@
 
 /* ========== FORM STYLES ========== */
 .anime-form {
-  background: linear-gradient(135deg, rgba(26, 26, 46, 0.6), rgba(42, 42, 66, 0.4));
+  background: linear-gradient(
+    135deg,
+    rgba(26, 26, 46, 0.6),
+    rgba(42, 42, 66, 0.4)
+  );
   border: 2px solid rgba(102, 126, 234, 0.2);
   border-radius: 12px;
   padding: 2rem;
@@ -863,7 +897,6 @@
 .form-group-section {
   margin-bottom: 3rem;
 }
-
 .form-section-title {
   font-size: 18px;
   font-weight: bold;
@@ -879,13 +912,11 @@
   gap: 1.5rem;
   margin-bottom: 1.5rem;
 }
-
 .form-group {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
 }
-
 .form-label {
   font-size: 14px;
   font-weight: 600;
@@ -896,7 +927,11 @@
 
 .form-input,
 .form-textarea {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   border: 2px solid rgba(102, 126, 234, 0.2);
   color: #ffffff;
   padding: 0.75rem 1rem;
@@ -905,15 +940,17 @@
   font-family: inherit;
   transition: all 0.3s ease;
 }
-
 .form-input:focus,
 .form-textarea:focus {
   outline: none;
   border-color: #667eea;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.1)
+  );
   box-shadow: 0 0 20px rgba(102, 126, 234, 0.3);
 }
-
 .form-textarea {
   resize: vertical;
   min-height: 150px;
@@ -929,7 +966,11 @@
 
 .image-upload-area {
   position: relative;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   border: 3px dashed rgba(102, 126, 234, 0.3);
   border-radius: 12px;
   padding: 3rem;
@@ -937,12 +978,14 @@
   cursor: pointer;
   transition: all 0.3s ease;
 }
-
 .image-upload-area:hover {
   border-color: rgba(240, 147, 251, 0.6);
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.1)
+  );
 }
-
 .file-input {
   display: none;
 }
@@ -955,21 +998,17 @@
   cursor: pointer;
   color: #667eea;
 }
-
 .image-upload-label svg {
   transition: all 0.3s ease;
 }
-
 .image-upload-area:hover .image-upload-label svg {
   color: #f093fb;
   transform: scale(1.1);
 }
-
 .image-upload-label p {
   margin: 0;
   font-weight: 600;
 }
-
 .upload-hint {
   font-size: 12px;
   color: #7a7a8e;
@@ -982,14 +1021,12 @@
   overflow: hidden;
   background: rgba(102, 126, 234, 0.1);
 }
-
 .image-preview img {
   width: 100%;
   height: 250px;
   object-fit: cover;
   display: block;
 }
-
 .preview-label {
   padding: 1rem;
   text-align: center;
@@ -1001,7 +1038,11 @@
 
 /* ========== EPISODE MANAGEMENT ========== */
 .episode-input-group {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   border: 1px solid rgba(102, 126, 234, 0.2);
   padding: 1.5rem;
   border-radius: 8px;
@@ -1009,7 +1050,11 @@
 }
 
 .btn-secondary {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.1)
+  );
   border: 2px solid rgba(102, 126, 234, 0.4);
   color: #667eea;
   padding: 0.75rem 1.5rem;
@@ -1024,7 +1069,6 @@
   width: 100%;
   justify-content: center;
 }
-
 .btn-secondary:hover {
   background: linear-gradient(135deg, #667eea, #f093fb);
   color: white;
@@ -1036,7 +1080,6 @@
 .episodes-list {
   margin-top: 2rem;
 }
-
 .episodes-title {
   font-size: 16px;
   font-weight: 600;
@@ -1048,28 +1091,24 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   border: 1px solid rgba(102, 126, 234, 0.2);
   padding: 1rem;
   border-radius: 8px;
   margin-bottom: 0.75rem;
   transition: all 0.3s ease;
 }
-
 .episode-card:hover {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.1)
+  );
   border-color: rgba(102, 126, 234, 0.4);
-}
-
-@keyframes slideUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
 }
 
 .animate-slideUp {
@@ -1081,7 +1120,6 @@
   align-items: flex-start;
   gap: 1rem;
 }
-
 .episode-number {
   background: linear-gradient(135deg, #667eea, #f093fb);
   color: white;
@@ -1091,17 +1129,14 @@
   font-size: 12px;
   white-space: nowrap;
 }
-
 .episode-details {
   flex: 1;
 }
-
 .episode-title {
   font-weight: 600;
   color: #ffffff;
   margin-bottom: 0.25rem;
 }
-
 .episode-meta {
   font-size: 12px;
   color: #b0b0c4;
@@ -1131,14 +1166,17 @@
   gap: 0.5rem;
   transition: all 0.3s ease;
 }
-
 .btn-primary:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
 }
 
 .btn-cancel {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(240, 147, 251, 0.05));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.1),
+    rgba(240, 147, 251, 0.05)
+  );
   color: #b0b0c4;
   padding: 0.75rem 2rem;
   border: 2px solid rgba(102, 126, 234, 0.3);
@@ -1148,174 +1186,979 @@
   cursor: pointer;
   transition: all 0.3s ease;
 }
-
 .btn-cancel:hover {
-  background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(240, 147, 251, 0.1));
+  background: linear-gradient(
+    135deg,
+    rgba(102, 126, 234, 0.2),
+    rgba(240, 147, 251, 0.1)
+  );
   color: #ffffff;
   border-color: rgba(102, 126, 234, 0.5);
 }
 
-/* ========== RESPONSIVE ========== */
-@media (max-width: 1024px) {
+/* ══════════════════════════════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+   1. Large Desktop  1280px+          → full layout (default)
+   2. Laptop         1024px–1279px    → 2-col form, stats wrap
+   3. Tablet Land    768px–1023px     → 1-col, table scrollable
+   4. Tablet Port    600px–767px      → compact navbar + table
+   5. Phone Large    480px–599px      → stacked everything
+   6. Phone Small    <480px           → minimal, essentials
+══════════════════════════════════════════════════════════════ */
+
+/* ── 1. Laptop (1024px – 1279px) ── */
+@media (max-width: 1279px) and (min-width: 1024px) {
   .admin-navbar-container {
-    flex-wrap: wrap;
+    padding: 1.2rem 1.5rem;
+    gap: 1.5rem;
   }
-
-  .admin-navbar-left {
-    flex: 1;
-    order: 1;
+  .admin-title {
+    font-size: 20px;
   }
-
   .admin-stats {
-    order: 2;
-    width: 100%;
-    margin-top: 1rem;
+    gap: 1.2rem;
   }
-
-  .image-upload-section {
-    grid-template-columns: 1fr;
+  .stat-item {
+    padding: 0.6rem 1rem;
+    gap: 0.5rem;
   }
-}
-
-@media (max-width: 768px) {
-  .admin-content {
-    padding: 1rem;
-  }
-
-  .admin-auth-container {
-    padding: 35px 25px;
-    max-width: 98%;
-    max-height: calc(100vh - 20px);
-    border-radius: 16px;
-  }
-
-  .admin-auth-overlay {
-    padding: 10px;
-  }
-
-  .admin-auth-header {
-    margin-bottom: 30px;
-  }
-
-  .admin-form-input {
-    padding: 12px 14px;
+  .stat-value {
     font-size: 16px;
   }
+  .stat-label {
+    font-size: 13px;
+  }
 
-  .admin-auth-submit-btn {
-    padding: 14px 20px;
+  .admin-tabs {
+    padding: 0 1.5rem;
+    margin: 1.5rem auto;
+  }
+  .tab-button {
+    padding: 0.9rem 1.5rem;
     font-size: 14px;
   }
 
-  .admin-image-upload-area {
-    min-height: 200px;
-    padding: 30px 20px;
+  .admin-content {
+    padding: 1.5rem;
+  }
+  .section-title {
+    font-size: 24px;
   }
 
-  .admin-auth-info {
-    padding: 20px;
-    margin-top: 25px;
+  .image-upload-section {
+    grid-template-columns: 1fr 220px;
+    gap: 1.5rem;
+  }
+  .anime-form {
+    padding: 1.5rem;
+  }
+  .form-row {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.2rem;
   }
 
-  .back-btn span {
-    display: none;
+  .success-message {
+    right: 1.5rem;
   }
+}
 
+/* ── 2. Tablet Landscape (768px – 1023px) ── */
+@media (max-width: 1023px) and (min-width: 768px) {
+  /* Navbar */
   .admin-navbar-container {
-    padding: 1rem;
+    padding: 1rem 1.2rem;
+    flex-wrap: wrap;
+    gap: 0.8rem;
   }
-
+  .admin-navbar-left {
+    flex: 1;
+    order: 1;
+    gap: 1rem;
+  }
+  .admin-profile-section {
+    order: 2;
+  }
+  .admin-stats {
+    order: 3;
+    width: 100%;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+  }
+  .stat-item {
+    padding: 0.6rem 1rem;
+    gap: 0.5rem;
+    flex: 1;
+    min-width: 120px;
+  }
+  .stat-value {
+    font-size: 16px;
+  }
+  .stat-label {
+    font-size: 12px;
+  }
   .admin-title {
     font-size: 18px;
   }
 
-  .anime-table {
-    font-size: 12px;
+  /* Tabs */
+  .admin-tabs {
+    padding: 0 1rem;
+    gap: 0.5rem;
+    margin: 1.2rem auto;
+  }
+  .tab-button {
+    padding: 0.8rem 1.2rem;
+    font-size: 13px;
   }
 
+  /* Content */
+  .admin-content {
+    padding: 1rem;
+  }
+  .section-title {
+    font-size: 22px;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Table: scrollable */
+  .anime-table-wrapper {
+    overflow-x: auto;
+  }
   .anime-table th,
   .anime-table td {
-    padding: 0.75rem 0.5rem;
+    padding: 1rem 0.8rem;
   }
-
+  .anime-table th {
+    font-size: 12px;
+  }
+  .anime-table td {
+    font-size: 13px;
+  }
   .anime-thumbnail {
-    width: 40px;
-    height: 55px;
+    width: 44px;
+    height: 60px;
+  }
+  .anime-cell-desc {
+    display: none;
   }
 
+  /* Form */
+  .anime-form {
+    padding: 1.5rem;
+  }
   .form-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+  .image-upload-section {
     grid-template-columns: 1fr;
   }
-
+  .image-preview img {
+    height: 200px;
+  }
   .form-actions {
-    flex-direction: column;
+    flex-wrap: wrap;
+  }
+  .btn-primary,
+  .btn-cancel {
+    flex: 1;
+    justify-content: center;
   }
 
+  /* Auth overlay */
+  .admin-auth-container {
+    padding: 35px 28px;
+    max-width: 500px;
+  }
+  .admin-auth-overlay {
+    padding: 16px;
+  }
+
+  /* Success toast */
+  .success-message {
+    right: 1rem;
+    top: 80px;
+  }
+}
+
+/* ── 3. Tablet Portrait (600px – 767px) ── */
+@media (max-width: 767px) and (min-width: 600px) {
+  /* Navbar collapses cleanly */
+  .admin-navbar-container {
+    padding: 0.9rem 1rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .admin-navbar-left {
+    flex: 1;
+    order: 1;
+    gap: 0.75rem;
+  }
+  .admin-profile-section {
+    order: 2;
+    padding: 6px 10px;
+  }
+  .admin-stats {
+    order: 3;
+    width: 100%;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .stat-item {
+    flex: 1;
+    min-width: 100px;
+    padding: 0.5rem 0.75rem;
+  }
+  .stat-value {
+    font-size: 15px;
+  }
+  .stat-label {
+    font-size: 11px;
+  }
+  .admin-title {
+    font-size: 16px;
+  }
+  .back-btn {
+    padding: 0.6rem 1rem;
+    font-size: 13px;
+  }
+  .admin-navbar-image {
+    width: 34px;
+    height: 34px;
+  }
+
+  /* Tabs */
+  .admin-tabs {
+    padding: 0 0.75rem;
+    gap: 4px;
+    margin: 1rem auto;
+  }
+  .tab-button {
+    padding: 0.7rem 1rem;
+    font-size: 12px;
+    gap: 4px;
+  }
+
+  /* Content */
+  .admin-content {
+    padding: 0.75rem;
+  }
+  .section-title {
+    font-size: 20px;
+    margin-bottom: 1.2rem;
+  }
+  .empty-state {
+    padding: 2.5rem 1rem;
+  }
+  .empty-icon {
+    font-size: 48px;
+  }
+  .empty-state p {
+    font-size: 14px;
+  }
+
+  /* Table */
+  .anime-table-wrapper {
+    overflow-x: auto;
+    border-radius: 10px;
+  }
+  .anime-table th {
+    padding: 0.75rem 0.6rem;
+    font-size: 11px;
+  }
+  .anime-table td {
+    padding: 0.75rem 0.6rem;
+    font-size: 12px;
+  }
+  .anime-thumbnail {
+    width: 36px;
+    height: 50px;
+    border-radius: 4px;
+  }
+  .anime-cell-title {
+    font-size: 12px;
+  }
+  .anime-cell-desc {
+    display: none;
+  }
+  .title-content {
+    gap: 0.6rem;
+  }
+  .rating-badge {
+    padding: 0.3rem 0.6rem;
+    font-size: 12px;
+  }
+  .actions-cell {
+    gap: 0.5rem;
+  }
+  .btn-icon {
+    padding: 0.4rem;
+  }
+
+  /* Form */
+  .anime-form {
+    padding: 1.2rem;
+    border-radius: 10px;
+  }
+  .form-section-title {
+    font-size: 16px;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .form-label {
+    font-size: 12px;
+  }
+  .form-input,
+  .form-textarea {
+    padding: 0.65rem 0.9rem;
+    font-size: 13px;
+  }
+  .image-upload-section {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+  .image-upload-area {
+    padding: 2rem 1.5rem;
+  }
+  .image-preview img {
+    height: 180px;
+  }
+  .form-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
   .btn-primary,
   .btn-cancel {
     width: 100%;
     justify-content: center;
+    font-size: 13px;
   }
 
-  .title-content {
+  /* Episode cards */
+  .episode-card {
     flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  .episode-input-group {
+    padding: 1rem;
   }
 
-  .anime-cell-title {
-    font-size: 12px;
+  /* Auth */
+  .admin-auth-container {
+    padding: 28px 20px;
+    max-width: 95%;
+    border-radius: 14px;
+  }
+  .admin-auth-overlay {
+    padding: 12px;
+  }
+  .admin-auth-header {
+    margin-bottom: 24px;
+  }
+  .admin-form-input {
+    padding: 12px 14px;
+  }
+  .admin-image-upload-area {
+    min-height: 200px;
+    padding: 28px 18px;
+  }
+  .admin-auth-info {
+    padding: 18px;
+    margin-top: 20px;
   }
 
-  .admin-profile-section {
-    flex-wrap: wrap;
-    width: 100%;
-  }
-
-  .admin-navbar-image {
-    width: 35px;
-    height: 35px;
+  /* Success toast */
+  .success-message {
+    right: 0.75rem;
+    left: 0.75rem;
+    top: 70px;
   }
 }
 
-@media (max-width: 480px) {
+/* ── 4. Phone Large (480px – 599px) ── */
+@media (max-width: 599px) and (min-width: 480px) {
+  /* Navbar */
   .admin-navbar-container {
+    padding: 0.75rem;
     flex-direction: column;
-    gap: 1rem;
+    gap: 0.75rem;
+    align-items: stretch;
   }
-
+  .admin-navbar-left {
+    justify-content: space-between;
+  }
   .admin-stats {
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.6rem;
   }
-
+  .stat-item {
+    flex: 1;
+    min-width: 90px;
+    padding: 0.5rem 0.6rem;
+    border-radius: 6px;
+  }
+  .stat-value {
+    font-size: 14px;
+  }
+  .stat-label {
+    font-size: 10px;
+  }
+  .admin-title {
+    font-size: 15px;
+  }
   .back-btn {
-    width: 100%;
-    justify-content: center;
-  }
-
-  .anime-table-wrapper {
-    overflow-x: auto;
-  }
-
-  .admin-auth-container {
-    max-width: 100%;
-    padding: 30px 20px;
-    border-radius: 12px;
-  }
-
-  .admin-image-upload-area {
-    padding: 25px 15px;
-    min-height: 180px;
-  }
-
-  .admin-auth-header {
-    margin-bottom: 25px;
-  }
-
-  .admin-form-label {
+    padding: 0.5rem 0.9rem;
     font-size: 12px;
   }
+  .admin-profile-section {
+    justify-content: space-between;
+    padding: 6px 8px;
+  }
+  .admin-navbar-image {
+    width: 30px;
+    height: 30px;
+  }
+  .admin-logout-btn {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
 
+  /* Tabs */
+  .admin-tabs {
+    padding: 0 0.75rem;
+    gap: 3px;
+    margin: 0.8rem auto;
+  }
+  .tab-button {
+    padding: 0.65rem 0.8rem;
+    font-size: 11px;
+    gap: 3px;
+  }
+
+  /* Content */
+  .admin-content {
+    padding: 0.75rem;
+  }
+  .section-title {
+    font-size: 18px;
+    margin-bottom: 1rem;
+  }
+
+  /* Table */
+  .anime-table-wrapper {
+    overflow-x: auto;
+    border-radius: 8px;
+  }
+  .anime-table th {
+    padding: 0.6rem 0.5rem;
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+  .anime-table td {
+    padding: 0.65rem 0.5rem;
+    font-size: 11px;
+  }
+  .anime-thumbnail {
+    width: 32px;
+    height: 44px;
+  }
+  .anime-cell-title {
+    font-size: 11px;
+  }
+  .anime-cell-desc {
+    display: none;
+  }
+  .rating-badge {
+    padding: 0.25rem 0.5rem;
+    font-size: 11px;
+  }
+  .actions-cell {
+    gap: 4px;
+  }
+  .btn-icon {
+    padding: 0.35rem;
+  }
+  .title-content {
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  /* Form */
+  .anime-form {
+    padding: 1rem;
+    border-radius: 10px;
+  }
+  .form-section-title {
+    font-size: 15px;
+    margin-bottom: 1rem;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+    margin-bottom: 1rem;
+  }
+  .form-group-section {
+    margin-bottom: 2rem;
+  }
+  .form-label {
+    font-size: 11px;
+  }
+  .form-input,
+  .form-textarea {
+    padding: 0.6rem 0.8rem;
+    font-size: 13px;
+  }
+  .form-textarea {
+    min-height: 120px;
+  }
+  .image-upload-section {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .image-upload-area {
+    padding: 1.8rem 1rem;
+  }
+  .image-preview img {
+    height: 160px;
+  }
+  .form-actions {
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+  }
+  .btn-primary,
+  .btn-cancel {
+    width: 100%;
+    justify-content: center;
+    font-size: 13px;
+    padding: 0.65rem 1rem;
+  }
+
+  /* Episode */
+  .episode-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+    padding: 0.75rem;
+  }
+  .episode-input-group {
+    padding: 0.9rem;
+  }
+
+  /* Empty state */
+  .empty-state {
+    padding: 2rem 0.75rem;
+  }
+  .empty-icon {
+    font-size: 40px;
+  }
+  .empty-state p {
+    font-size: 13px;
+  }
+
+  /* Auth */
+  .admin-auth-container {
+    padding: 24px 16px;
+    max-width: 100%;
+    border-radius: 12px;
+  }
+  .admin-auth-overlay {
+    padding: 10px;
+  }
+  .admin-auth-header {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+  }
+  .admin-auth-logo {
+    font-size: 20px;
+  }
+  .auth-logo-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  .admin-auth-subtitle {
+    font-size: 14px;
+  }
+  .admin-form-label {
+    font-size: 11px;
+  }
   .admin-form-input {
     padding: 11px 12px;
-    font-size: 15px;
+    font-size: 14px;
+  }
+  .admin-image-upload-area {
+    min-height: 180px;
+    padding: 24px 14px;
+  }
+  .admin-auth-info {
+    padding: 16px;
+    margin-top: 16px;
+  }
+  .admin-info-title {
+    font-size: 12px;
+  }
+  .admin-info-text {
+    font-size: 12px;
+  }
+  .admin-auth-submit-btn {
+    padding: 13px 18px;
+    font-size: 14px;
+  }
+
+  /* Success toast */
+  .success-message {
+    right: 0.5rem;
+    left: 0.5rem;
+    top: auto;
+    bottom: 1rem;
+  }
+}
+
+/* ── 5. Phone Small (< 480px) ── */
+@media (max-width: 479px) {
+  /* Navbar */
+  .admin-navbar-container {
+    padding: 0.6rem;
+    flex-direction: column;
+    gap: 0.6rem;
+    align-items: stretch;
+  }
+  .admin-navbar-left {
+    gap: 0.6rem;
+  }
+  .back-btn {
+    padding: 0.5rem 0.75rem;
+    font-size: 12px;
+  }
+  .back-btn span {
+    display: none;
+  } /* icon only */
+  .admin-title {
+    font-size: 14px;
+  }
+  .admin-profile-section {
+    padding: 5px 7px;
+    gap: 8px;
+  }
+  .admin-navbar-image {
+    width: 28px;
+    height: 28px;
+    border-width: 1.5px;
+  }
+  .admin-logout-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+    gap: 4px;
+  }
+
+  /* Stats — 2-col grid */
+  .admin-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .stat-item {
+    padding: 0.45rem 0.6rem;
+    border-radius: 6px;
+    gap: 6px;
+  }
+  .stat-value {
+    font-size: 14px;
+  }
+  .stat-label {
+    font-size: 10px;
+  }
+
+  /* Tabs — icon only on tiny screens */
+  .admin-tabs {
+    padding: 0 0.5rem;
+    gap: 2px;
+    margin: 0.6rem auto;
+  }
+  .tab-button {
+    padding: 0.6rem 0.7rem;
+    font-size: 11px;
+    gap: 2px;
+  }
+  .tab-button span {
+    display: none;
+  } /* hide tab text labels */
+
+  /* Content */
+  .admin-content {
+    padding: 0.5rem;
+  }
+  .section-title {
+    font-size: 16px;
+    margin-bottom: 0.8rem;
+  }
+
+  /* Table — scroll */
+  .anime-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 8px;
+  }
+  .anime-table {
+    min-width: 480px;
+  } /* force scroll rather than squash */
+  .anime-table th {
+    padding: 0.55rem 0.5rem;
+    font-size: 10px;
+  }
+  .anime-table td {
+    padding: 0.55rem 0.5rem;
+    font-size: 11px;
+  }
+  .anime-thumbnail {
+    width: 28px;
+    height: 38px;
+    border-radius: 3px;
+  }
+  .anime-cell-title {
+    font-size: 10px;
+  }
+  .anime-cell-desc {
+    display: none;
+  }
+  .title-content {
+    gap: 0.4rem;
+  }
+  .rating-badge {
+    padding: 0.2rem 0.4rem;
+    font-size: 10px;
+  }
+  .actions-cell {
+    gap: 3px;
+  }
+  .btn-icon {
+    padding: 0.3rem;
+    border-radius: 4px;
+  }
+
+  /* Form */
+  .anime-form {
+    padding: 0.75rem;
+    border-radius: 8px;
+  }
+  .form-group-section {
+    margin-bottom: 1.5rem;
+  }
+  .form-section-title {
+    font-size: 14px;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.6rem;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+  .form-label {
+    font-size: 11px;
+  }
+  .form-input,
+  .form-textarea {
+    padding: 0.55rem 0.7rem;
+    font-size: 13px;
+    border-radius: 6px;
+  }
+  .form-textarea {
+    min-height: 100px;
+  }
+  .image-upload-section {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  .image-upload-area {
+    padding: 1.5rem 0.75rem;
+    border-radius: 8px;
+  }
+  .image-upload-label p {
+    font-size: 13px;
+  }
+  .upload-hint {
+    font-size: 11px;
+  }
+  .image-preview img {
+    height: 140px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1.2rem;
+    padding-top: 1.2rem;
+  }
+  .btn-primary,
+  .btn-cancel {
+    width: 100%;
+    justify-content: center;
+    font-size: 12px;
+    padding: 0.6rem;
+    border-radius: 6px;
+  }
+
+  /* Episodes */
+  .episode-card {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.65rem;
+    border-radius: 6px;
+  }
+  .episode-info {
+    gap: 0.6rem;
+  }
+  .episode-number {
+    font-size: 11px;
+    padding: 0.4rem 0.6rem;
+  }
+  .episode-title {
+    font-size: 12px;
+  }
+  .episode-meta {
+    font-size: 11px;
+  }
+  .episode-input-group {
+    padding: 0.75rem;
+    border-radius: 6px;
+  }
+  .btn-secondary {
+    font-size: 13px;
+    padding: 0.65rem 1rem;
+  }
+  .episodes-title {
+    font-size: 14px;
+  }
+
+  /* Empty state */
+  .empty-state {
+    padding: 1.5rem 0.5rem;
+    border-radius: 8px;
+  }
+  .empty-icon {
+    font-size: 36px;
+  }
+  .empty-state p {
+    font-size: 12px;
+    margin-bottom: 1.2rem;
+  }
+
+  /* Auth overlay */
+  .admin-auth-overlay {
+    padding: 8px;
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+  .admin-auth-container {
+    padding: 20px 14px;
+    max-width: 100%;
+    border-radius: 12px;
+    max-height: calc(100vh - 28px);
+  }
+  .admin-auth-header {
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+  }
+  .admin-auth-logo {
+    font-size: 18px;
+    gap: 8px;
+  }
+  .auth-logo-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+    border-radius: 9px;
+  }
+  .admin-auth-subtitle {
+    font-size: 13px;
+  }
+  .admin-auth-form {
+    gap: 14px;
+  }
+  .admin-form-group {
+    gap: 7px;
+  }
+  .admin-form-label {
+    font-size: 11px;
+    gap: 6px;
+  }
+  .admin-form-input {
+    padding: 10px 11px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+  .admin-image-upload-area {
+    min-height: 160px;
+    padding: 20px 12px;
+    border-radius: 10px;
+  }
+  .admin-upload-label p {
+    font-size: 12px;
+  }
+  .admin-upload-hint {
+    font-size: 11px;
+  }
+  .admin-auth-submit-btn {
+    padding: 12px 16px;
+    font-size: 13px;
+    margin-top: 10px;
+    border-radius: 8px;
+  }
+  .admin-auth-footer {
+    padding: 16px 0;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .admin-auth-toggle-text {
+    font-size: 12px;
+  }
+  .admin-auth-toggle-btn {
+    padding: 10px 14px;
+    font-size: 13px;
+    border-radius: 8px;
+  }
+  .admin-auth-info {
+    padding: 14px;
+    margin-top: 14px;
+    border-radius: 8px;
+  }
+  .admin-info-title {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+  .admin-info-text {
+    font-size: 11px;
+  }
+  .admin-info-hint {
+    font-size: 10px;
+  }
+  .admin-auth-right {
+    margin-top: 16px;
+    padding-top: 16px;
+    gap: 14px;
+  }
+
+  /* Success toast — bottom of screen */
+  .success-message {
+    right: 0.4rem;
+    left: 0.4rem;
+    top: auto;
+    bottom: 0.75rem;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+  }
+  .success-icon {
+    font-size: 18px;
+  }
+  .success-message p {
+    font-size: 12px;
   }
 }

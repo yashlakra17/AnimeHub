@@ -1,6 +1,9 @@
+/* =====================================================
+   AnimeWebsite.css — Complete styles + new features
+===================================================== */
 @import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@700;900&family=Noto+Sans+JP:wght@400;700&display=swap");
 
-/* ── Variables Thing ── */
+/* ── Variables ── */
 :root {
   --primary: #667eea;
   --secondary: #764ba2;
@@ -30,6 +33,7 @@
   --text-tertiary: #94a3b8;
 }
 
+/* ── Reset ── */
 *,
 *::before,
 *::after {
@@ -59,8 +63,7 @@ body {
   position: relative;
 }
 
-/* ── Animations part ── */
-
+/* ── Animations ── */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -170,7 +173,6 @@ body {
 }
 
 /* ── Loading ── */
-
 .loading-state {
   display: flex;
   align-items: center;
@@ -194,8 +196,9 @@ body {
   font-size: 16px;
 }
 
-/*  Social Float */
-
+/* ════════════════════════════════════════
+   FLOATING SOCIAL — LEFT SIDE
+════════════════════════════════════════ */
 .aw-social-float {
   position: fixed;
   z-index: 200;
@@ -263,6 +266,7 @@ body {
   transform: translateX(4px);
 }
 
+/* ── Scroll to top ── */
 .aw-scroll-top {
   position: fixed;
   right: 28px;
@@ -287,7 +291,9 @@ body {
   box-shadow: 0 14px 32px rgba(102, 126, 234, 0.6);
 }
 
-/* Main Layout */
+/* ════════════════════════════════════════
+   MAIN LAYOUT
+════════════════════════════════════════ */
 .main-container {
   max-width: 1400px;
   margin: 0 auto;
@@ -297,13 +303,15 @@ body {
   padding: 36px 20px;
 }
 
-/* Section Part */
+/* ════════════════════════════════════════
+   SECTION HEADER (new unified style)
+════════════════════════════════════════ */
 .aw-section {
   background: var(--card-bg);
   border: 1px solid var(--border-color);
   border-radius: 14px;
   padding: 28px;
-  margin-bottom: 15px;
+  margin-bottom: 0;
 }
 
 .aw-section-head {
@@ -559,7 +567,7 @@ body {
   color: var(--text-tertiary);
 }
 
-/* Show/Less Btn  */
+/* ── Show More / Less button ── */
 .aw-more-row {
   display: flex;
   justify-content: center;
@@ -607,6 +615,7 @@ body {
   letter-spacing: 0.3px;
 }
 
+/* ── Empty state ── */
 .aw-empty-state {
   display: flex;
   flex-direction: column;
@@ -646,8 +655,9 @@ body {
   text-align: center;
 }
 
-/* Ranking / Airing Section */
-
+/* ════════════════════════════════════════
+   RANKINGS / TOP AIRING TABS
+════════════════════════════════════════ */
 .aw-tabs {
   display: flex;
   gap: 6px;
@@ -685,6 +695,7 @@ body {
   box-shadow: 0 4px 14px rgba(102, 126, 234, 0.2);
 }
 
+/* Ranking list items */
 .aw-ranking-list {
   display: flex;
   flex-direction: column;
@@ -775,7 +786,9 @@ body {
   border: 1px solid rgba(6, 182, 212, 0.3);
 }
 
-/* Continue Watching */
+/* ════════════════════════════════════════
+   CONTINUE WATCHING
+════════════════════════════════════════ */
 .continue-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -875,7 +888,9 @@ body {
   box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
 }
 
-/* Comments Sidebar */
+/* ════════════════════════════════════════
+   COMMENTS SIDEBAR
+════════════════════════════════════════ */
 .comments-sidebar {
   background: var(--card-bg);
   border: 1px solid var(--border-color);
@@ -979,8 +994,9 @@ body {
   font-size: 14px;
 }
 
-/* Genres Sidebar */
-
+/* ════════════════════════════════════════
+   GENRES SIDEBAR — CHIP GRID (new)
+════════════════════════════════════════ */
 .genres-sidebar {
   background: var(--card-bg);
   border: 1px solid var(--border-color);
@@ -1008,6 +1024,7 @@ body {
   border-radius: 2px;
 }
 
+/* Genre chip grid — compact 2-col */
 .aw-genre-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1071,8 +1088,6 @@ body {
 }
 
 /* Genre mini preview */
-
-
 .aw-genre-preview {
   border-top: 1px solid var(--border-color);
   padding-top: 14px;
@@ -1127,8 +1142,9 @@ body {
   opacity: 1;
 }
 
-/* Auth Modal */
-
+/* ════════════════════════════════════════
+   AUTH MODAL (keeping from original)
+════════════════════════════════════════ */
 .auth-modal-overlay {
   position: fixed;
   inset: 0;
@@ -1302,7 +1318,9 @@ body {
   border-color: var(--accent-color);
 }
 
-/* Footer  Part*/
+/* ════════════════════════════════════════
+   FOOTER
+════════════════════════════════════════ */
 .footer {
   background: linear-gradient(
     135deg,
@@ -1431,7 +1449,9 @@ body {
   font-size: 12px;
 }
 
-/* Toastify notifi */
+/* ════════════════════════════════════════
+   TOASTIFY
+════════════════════════════════════════ */
 .Toastify__toast-container {
   z-index: 9999;
 }
@@ -1474,9 +1494,9 @@ body {
   color: #f1f5f9;
 }
 
-/*Watch Page*/
-
-
+/* ════════════════════════════════════════
+   WATCH PAGE
+════════════════════════════════════════ */
 .watch-page {
   min-height: 100vh;
   background: linear-gradient(135deg, #0f172a 0%, #1a1f3a 100%);
@@ -1654,72 +1674,343 @@ body {
   font-size: 14px;
 }
 
-/* Responsive PART   */
-@media (max-width: 1100px) {
+/* ════════════════════════════════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+   1. Large Desktop  1280px+          → 3-col layout (default)
+   2. Laptop         1024px–1279px    → 3-col, tighter spacing
+   3. Tablet Land    768px–1023px     → 1-col, sidebars collapse
+   4. Tablet Port    600px–767px      → 1-col, compact sections
+   5. Phone Large    480px–599px      → 1-col, streamlined layout
+   6. Phone Small    <480px           → minimal, essentials only
+════════════════════════════════════════════════════════════════ */
+
+/* ── 1. Laptop (1024px – 1279px) ── */
+@media (max-width: 1279px) and (min-width: 1024px) {
+  .main-container {
+    grid-template-columns: 240px 1fr 220px;
+    gap: 20px;
+    padding: 28px 16px;
+  }
+
+  .comments-sidebar,
+  .genres-sidebar {
+    top: 76px;
+  }
+
+  .aw-section {
+    padding: 22px;
+  }
+  .aw-section-title {
+    font-size: 17px;
+  }
+
+  .aw-featured-grid {
+    grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+    gap: 14px;
+  }
+  .continue-grid {
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 28px;
+  }
+
+  /* Social float */
+  .aw-social-float.left {
+    left: 14px;
+  }
+  .aw-scroll-top {
+    right: 18px;
+  }
+}
+
+/* ── 2. Tablet Landscape (768px – 1023px) ──
+   Collapse to 1-col; sidebars go below center content
+*/
+@media (max-width: 1023px) and (min-width: 768px) {
   .main-container {
     grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 24px 16px;
   }
+
+  /* Sidebars: unstick, show as horizontal strips */
   .comments-sidebar,
   .genres-sidebar {
     position: static;
+    border-radius: 12px;
   }
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
 
-@media (max-width: 768px) {
-  .main-container {
-    padding: 16px;
+  /* Comments sidebar: compact list height */
+  .comments-list {
+    max-height: 320px;
+  }
+
+  /* Genres: 3-col chip grid on tablet */
+  .aw-genre-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+  }
+
+  .aw-section {
+    padding: 22px;
+  }
+  .aw-section-title {
+    font-size: 18px;
+  }
+
+  /* Featured grid */
+  .aw-featured-grid {
+    grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+    gap: 14px;
+  }
+
+  /* Continue watching */
+  .continue-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 16px;
   }
-  .aw-section {
-    padding: 18px;
+
+  /* Rankings tabs wrap */
+  .aw-tabs {
+    flex-wrap: wrap;
+    gap: 6px;
   }
-  .aw-featured-grid {
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-    gap: 12px;
-  }
-  .aw-genre-grid {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
-  .watch-content {
-    grid-template-columns: 1fr;
-  }
-  .watch-sidebar {
-    position: static;
-  }
-  .watch-header h1 {
-    font-size: 24px;
-  }
+
+  /* Footer */
   .footer-grid {
     grid-template-columns: 1fr 1fr;
-    gap: 24px;
+    gap: 28px;
   }
+  .footer {
+    padding: 36px 16px 20px;
+  }
+
+  /* Social + scroll */
   .aw-social-float.left {
-    left: 12px;
-    bottom: 20px;
+    left: 14px;
+    bottom: 22px;
   }
   .aw-scroll-top {
-    right: 14px;
-    bottom: 20px;
+    right: 16px;
+    bottom: 22px;
+  }
+  .aw-social-toggle {
+    width: 46px;
+    height: 46px;
+  }
+  .aw-scroll-top {
+    width: 42px;
+    height: 42px;
   }
 }
 
-@media (max-width: 480px) {
+/* ── 3. Tablet Portrait (600px – 767px) ── */
+@media (max-width: 767px) and (min-width: 600px) {
+  .main-container {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 18px 14px;
+  }
+
+  .comments-sidebar,
+  .genres-sidebar {
+    position: static;
+    padding: 16px;
+    border-radius: 10px;
+  }
+  .comments-list {
+    max-height: 260px;
+  }
+
+  /* Genres 3-col */
+  .aw-genre-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+
+  .aw-section {
+    padding: 18px;
+    margin-bottom: 12px;
+  }
+  .aw-section-title {
+    font-size: 16px;
+  }
+  .aw-section-head {
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  /* Featured: 3 columns */
+  .aw-featured-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .aw-card-title {
+    font-size: 12px;
+  }
+  .aw-card-info {
+    padding: 9px 10px 11px;
+  }
+
+  /* Rankings */
+  .aw-rank-thumb {
+    width: 38px;
+    height: 52px;
+  }
+  .aw-rank-title {
+    font-size: 13px;
+  }
+  .aw-tabs {
+    gap: 5px;
+  }
+  .aw-tab {
+    font-size: 11px;
+    padding: 5px 11px;
+  }
+
+  /* Continue watching */
+  .continue-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .continue-info {
+    padding: 10px;
+  }
+  .continue-title {
+    font-size: 12px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .footer {
+    padding: 28px 14px 18px;
+    margin-top: 40px;
+  }
+
+  /* Social */
+  .aw-social-float.left {
+    left: 10px;
+    bottom: 18px;
+  }
+  .aw-scroll-top {
+    right: 12px;
+    bottom: 18px;
+  }
+  .aw-social-toggle {
+    width: 44px;
+    height: 44px;
+  }
+  .aw-scroll-top {
+    width: 40px;
+    height: 40px;
+  }
+  .aw-social-item {
+    font-size: 12px;
+    padding: 6px 12px 6px 9px;
+  }
+
+  /* Auth modal */
+  .auth-modal-container {
+    padding: 28px 22px;
+    max-width: 420px;
+  }
+}
+
+/* ── 4. Phone Large (480px – 599px) ── */
+@media (max-width: 599px) and (min-width: 480px) {
+  .main-container {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 14px 12px;
+  }
+
+  /* Sidebars compact */
+  .comments-sidebar,
+  .genres-sidebar {
+    position: static;
+    padding: 14px;
+    border-radius: 10px;
+  }
+  .comments-list {
+    max-height: 220px;
+  }
+  .comments-title {
+    font-size: 14px;
+  }
+  .comment-item {
+    padding: 8px;
+    gap: 8px;
+  }
+  .comment-text {
+    font-size: 11px;
+  }
+
+  /* Genres 2-col */
+  .aw-genre-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .aw-genre-name {
+    font-size: 10px;
+  }
+
+  .aw-section {
+    padding: 14px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+  }
+  .aw-section-title {
+    font-size: 15px;
+  }
+  .aw-section-head {
+    margin-bottom: 14px;
+    gap: 8px;
+  }
+
+  /* Featured: 2 columns */
   .aw-featured-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
   }
-  .aw-genre-grid {
-    grid-template-columns: 1fr 1fr;
+  .aw-card-title {
+    font-size: 12px;
   }
-  .comments-sidebar,
-  .genres-sidebar {
+  .aw-card-info {
+    padding: 8px 9px 10px;
+  }
+  .aw-card-meta {
+    font-size: 10px;
+  }
+
+  /* Rankings */
+  .aw-rank-item {
+    padding: 9px 10px;
+    gap: 8px;
+  }
+  .aw-rank-thumb {
+    width: 34px;
+    height: 48px;
+    border-radius: 5px;
+  }
+  .aw-rank-title {
+    font-size: 12px;
+  }
+  .aw-rank-jp {
     display: none;
   }
-  .footer-grid {
-    grid-template-columns: 1fr;
+  .aw-rank-meta {
+    font-size: 10px;
+  }
+  .aw-rank-badge {
+    font-size: 10px;
+    padding: 2px 7px;
   }
   .aw-tabs {
     gap: 4px;
@@ -1727,5 +2018,320 @@ body {
   .aw-tab {
     font-size: 11px;
     padding: 5px 10px;
+  }
+
+  /* Continue watching */
+  .continue-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .continue-info {
+    padding: 9px;
+  }
+  .continue-title {
+    font-size: 11px;
+    margin-bottom: 7px;
+  }
+  .btn-resume {
+    font-size: 12px;
+    padding: 7px;
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .footer {
+    padding: 24px 12px 16px;
+    margin-top: 32px;
+  }
+  .footer-logo-text {
+    font-size: 16px;
+  }
+  .footer-description {
+    font-size: 12px;
+  }
+  .footer-bottom {
+    font-size: 11px;
+  }
+
+  /* Social float */
+  .aw-social-float.left {
+    left: 8px;
+    bottom: 16px;
+  }
+  .aw-social-toggle {
+    width: 42px;
+    height: 42px;
+  }
+  .aw-scroll-top {
+    right: 10px;
+    bottom: 16px;
+    width: 38px;
+    height: 38px;
+  }
+  .aw-social-item {
+    font-size: 11px;
+    padding: 6px 10px 6px 8px;
+    gap: 7px;
+  }
+
+  /* Auth modal */
+  .auth-modal-container {
+    padding: 22px 16px;
+    border-radius: 12px;
+  }
+  .auth-title {
+    font-size: 22px;
+  }
+
+  /* More btn */
+  .aw-more-btn {
+    font-size: 13px;
+    padding: 9px 20px;
+  }
+}
+
+/* ── 5. Phone Small (< 480px) ── */
+@media (max-width: 479px) {
+  .main-container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 12px 10px;
+  }
+
+  /* Hide sidebars entirely on tiny phone — too cramped */
+  .comments-sidebar,
+  .genres-sidebar {
+    display: none;
+  }
+
+  .aw-section {
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+  }
+  .aw-section-title {
+    font-size: 14px;
+  }
+  .aw-section-bar {
+    height: 20px;
+  }
+  .aw-section-head {
+    margin-bottom: 12px;
+    gap: 6px;
+  }
+  .aw-count-badge {
+    font-size: 11px;
+    padding: 2px 9px;
+  }
+
+  /* Featured: 2-col fixed */
+  .aw-featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+  }
+  .aw-card {
+    border-radius: 9px;
+  }
+  .aw-card-title {
+    font-size: 11px;
+  }
+  .aw-card-info {
+    padding: 7px 8px 9px;
+  }
+  .aw-card-jp {
+    display: none;
+  }
+  .aw-card-meta {
+    font-size: 10px;
+  }
+  .aw-card-status {
+    font-size: 9px;
+    padding: 2px 6px;
+    top: 6px;
+    left: 6px;
+  }
+  .aw-card-rating {
+    font-size: 10px;
+    padding: 2px 6px;
+    top: 6px;
+    right: 6px;
+  }
+  .aw-card-play {
+    font-size: 12px;
+    padding: 7px 14px;
+  }
+  .aw-card-fav {
+    font-size: 11px;
+    padding: 5px 12px;
+  }
+
+  /* Genre active pill */
+  .aw-genre-active-pill {
+    font-size: 11px;
+    padding: 2px 8px;
+  }
+
+  /* Rankings */
+  .aw-ranking-list {
+    gap: 8px;
+  }
+  .aw-rank-item {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .aw-rank-thumb {
+    width: 32px;
+    height: 44px;
+    border-radius: 4px;
+  }
+  .aw-rank-num {
+    font-size: 13px;
+    min-width: 22px;
+  }
+  .aw-rank-title {
+    font-size: 12px;
+  }
+  .aw-rank-jp {
+    display: none;
+  }
+  .aw-rank-meta {
+    font-size: 10px;
+  }
+  .aw-rank-badge {
+    display: none;
+  }
+
+  /* Ranking tabs — compact */
+  .aw-tabs {
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .aw-tab {
+    font-size: 10px;
+    padding: 4px 8px;
+    gap: 3px;
+  }
+
+  /* Continue watching: 1-col on tiny phone */
+  .continue-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .continue-info {
+    padding: 10px;
+  }
+  .continue-title {
+    font-size: 13px;
+  }
+  .btn-resume {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  /* Empty state */
+  .aw-empty-state {
+    padding: 36px 14px;
+  }
+  .aw-empty-state span {
+    font-size: 36px;
+  }
+  .aw-empty-state p {
+    font-size: 13px;
+  }
+  .aw-reset-btn {
+    font-size: 13px;
+    padding: 8px 18px;
+  }
+
+  /* More btn */
+  .aw-more-btn {
+    font-size: 12px;
+    padding: 8px 18px;
+  }
+  .aw-more-row {
+    margin-top: 14px;
+  }
+
+  /* Footer: 1-col, minimal */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .footer {
+    padding: 20px 10px 14px;
+    margin-top: 24px;
+  }
+  .footer-logo-text {
+    font-size: 15px;
+  }
+  .footer-description {
+    font-size: 11px;
+  }
+  .footer-title {
+    font-size: 12px;
+  }
+  .footer-links a {
+    font-size: 12px;
+  }
+  .footer-bottom {
+    font-size: 10px;
+    padding-top: 14px;
+  }
+
+  /* Social float — very compact */
+  .aw-social-float.left {
+    left: 8px;
+    bottom: 14px;
+  }
+  .aw-social-toggle {
+    width: 40px;
+    height: 40px;
+  }
+  .aw-scroll-top {
+    right: 8px;
+    bottom: 14px;
+    width: 36px;
+    height: 36px;
+  }
+  .aw-social-item {
+    font-size: 11px;
+    padding: 5px 9px 5px 7px;
+    gap: 6px;
+  }
+  .aw-social-items {
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+
+  /* Auth modal */
+  .auth-modal-container {
+    padding: 18px 14px;
+    border-radius: 12px;
+    max-width: calc(100vw - 20px);
+  }
+  .auth-title {
+    font-size: 20px;
+  }
+  .auth-subtitle {
+    font-size: 13px;
+  }
+  .auth-input {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  .auth-submit-btn {
+    padding: 11px;
+    font-size: 14px;
+  }
+
+  /* Toastify */
+  .Toastify__toast {
+    padding: 12px;
+  }
+  .Toastify__toast-body {
+    font-size: 12px;
   }
 }

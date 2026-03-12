@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect,} from "react";
 import {
   Heart,
   Star,
@@ -16,8 +16,6 @@ import {
   TrendingUp,
   ChevronDown,
   Play,
-  Grid,
-  List,
   ArrowUp,
 } from "lucide-react";
 import { ToastContainer, toast } from "react-toastify";
@@ -76,7 +74,10 @@ const SOCIAL = [
     username: "AnimeStudio",
     color: "#0A66C2",
   },
-  { icon: Github, name: "GitHub", username: "AnimeDev", color: "#e2e8f0" },
+  { icon: Github, 
+    name: "GitHub",
+    username: "yashlakra0117", 
+    color: "#e2e8f0" },
 ];
 
 const COMMENTS = [
@@ -650,16 +651,16 @@ const AnimeWebsite = ({ animeList = [] }) => {
               <h4 className="footer-title">Browse</h4>
               <ul className="footer-links">
                 <li>
-                  <a href="#">New Releases</a>
+                  <a href="/">New Releases</a>
                 </li>
                 <li>
-                  <a href="#">Top Rated</a>
+                  <a href="/">Top Rated</a>
                 </li>
                 <li>
-                  <a href="#">Popular</a>
+                  <a href="/">Popular</a>
                 </li>
                 <li>
-                  <a href="#">Completed</a>
+                  <a href="/">Completed</a>
                 </li>
               </ul>
             </div>
@@ -667,16 +668,16 @@ const AnimeWebsite = ({ animeList = [] }) => {
               <h4 className="footer-title">Community</h4>
               <ul className="footer-links">
                 <li>
-                  <a href="#">Forums</a>
+                  <a href="/">Forums</a>
                 </li>
                 <li>
-                  <a href="#">News</a>
+                  <a href="/">News</a>
                 </li>
                 <li>
-                  <a href="#">Watch Together</a>
+                  <a href="/">Watch Together</a>
                 </li>
                 <li>
-                  <a href="#">Discord</a>
+                  <a href="/">Discord</a>
                 </li>
               </ul>
             </div>
@@ -684,16 +685,16 @@ const AnimeWebsite = ({ animeList = [] }) => {
               <h4 className="footer-title">Connect</h4>
               <ul className="footer-links">
                 <li>
-                  <a href="#">Twitter</a>
+                  <a href="/">Twitter</a>
                 </li>
                 <li>
-                  <a href="#">Instagram</a>
+                  <a href="/">Instagram</a>
                 </li>
                 <li>
-                  <a href="#">Reddit</a>
+                  <a href="/">Reddit</a>
                 </li>
                 <li>
-                  <a href="#">GitHub</a>
+                  <a href="/">GitHub</a>
                 </li>
               </ul>
             </div>

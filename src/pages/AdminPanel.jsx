@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState} from "react";
 import {
   ArrowLeft,
   Plus,
@@ -10,7 +10,6 @@ import {
   EyeOff,
   Mail,
   Lock,
-  X,
   LogOut,
 } from "lucide-react";
 import "../styles/AdminPanel.css";
@@ -34,7 +33,7 @@ const AdminPanel = ({
   // ============ AUTHENTICATION STATE ============
   const [isAdminAuthenticated, setIsAdminAuthenticated] = useState(false);
   const [adminProfileImage, setAdminProfileImage] = useState(null);
-  const [showAuthModal, setShowAuthModal] = useState(true);
+  const [, setShowAuthModal] = useState(true);
   const [authError, setAuthError] = useState("");
   const [authSuccess, setAuthSuccess] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -96,7 +95,7 @@ const AdminPanel = ({
     duration: "",
     file: "",
   });
-  const [editingId, setEditingId] = useState(null);
+  const [, setEditingId] = useState(null);
   const [successMessage, setSuccessMessage] = useState("");
   const [imagePreview, setImagePreview] = useState("");
 
