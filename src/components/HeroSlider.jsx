@@ -1,4 +1,4 @@
-import React, { useState, useEffect} from "react";
+import React, { useState, useEffect, useCallback } from "react";
 import {
   Play,
   Info,
@@ -147,33 +147,39 @@ const HeroSlider = ({ animeList = [] }) => {
   const N = slides.length;
   const DURATION = 7000;
 
-  useEffect(() => {
-    if (!autoPlay || N === 0) return;
-    setProgress(0);
-    let p = 0;
-    const step = 100 / (DURATION / 50);
-    const prog = setInterval(() => {
-      p += step;
-      setProgress(Math.min(p, 100));
-    }, 50);
-    const adv = setTimeout(() => goTo((current + 1) % N), DURATION);
-    return () => {
-      clearInterval(prog);
-      clearTimeout(adv);
-    };
-  }, [autoPlay, current, N]);
+const goTo = useCallback((idx) => {
+  if (transitioning || idx === current) return;
 
-  const goTo = (idx) => {
-    if (transitioning || idx === current) return;
-    setTransitioning(true);
-    setPrev(current);
-    setCurrent(idx);
-    setProgress(0);
-    setTimeout(() => {
-      setTransitioning(false);
-      setPrev(null);
-    }, 1000);
+  setTransitioning(true);
+  setPrev(current);
+  setCurrent(idx);
+  setProgress(0);
+
+  setTimeout(() => {
+    setTransitioning(false);
+    setPrev(null);
+  }, 1000);
+}, [transitioning, current]);
+
+useEffect(() => {
+  if (!autoPlay || N === 0) return;
+
+  setProgress(0);
+  let p = 0;
+  const step = 100 / (DURATION / 50);
+
+  const prog = setInterval(() => {
+    p += step;
+    setProgress(Math.min(p, 100));
+  }, 50);
+
+  const adv = setTimeout(() => goTo((current + 1) % N), DURATION);
+
+  return () => {
+    clearInterval(prog);
+    clearTimeout(adv);
   };
+}, [autoPlay, current, N, goTo]);
 
   const handlePrev = () => {
     setAutoPlay(false);
