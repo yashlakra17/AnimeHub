@@ -1,18 +1,17 @@
-# 🎌 AnimeHub
-
+🎌 AnimeHub
 A modern, full-featured anime streaming website built with React.
+🔴 Live Preview
+View Live Demo — Click here to see AnimeHub in action!
+🚀 Tech Stack
 
-## 🚀 Tech Stack
+React — UI framework
+React Router DOM — page routing
+Lucide React — icons
+React Toastify — notifications
+CSS3 — custom animations & themes
+Google Fonts — Orbitron, Rajdhani, Noto Sans JP
 
-- **React** — UI framework
-- **React Router DOM** — page routing
-- **Lucide React** — icons
-- **React Toastify** — notifications
-- **CSS3** — custom animations & themes
-- **Google Fonts** — Orbitron, Rajdhani, Noto Sans JP
-
-## 📁 Project Structure
-```
+📁 Project Structure
 src/
 ├── components/
 │   ├── Navbar.jsx
@@ -27,11 +26,8 @@ src/
 │   ├── HeroSlider.css
 │   └── WatchPage.css
 └── App.jsx
-```
-
-## ⚙️ Getting Started
-```bash
-# Install dependencies
+⚙️ Getting Started
+bash# Install dependencies
 npm install
 
 # Start development server
@@ -39,37 +35,27 @@ npm start
 
 # Build for production
 npm run build
-```
+✨ Features
 
-## ✨ Features
+🎬 YouTube video player + local file upload
+🔍 Live anime search in navbar
+🎠 Cinematic hero slider with Ken Burns effect
+🏷️ Genre filtering with live counts
+📊 Rankings with tabs (Top Airing, Latest, Completed, Trending)
+❤️ Favorites with heart burst animation
+👍 Like / Dislike system
+🔗 Share to WhatsApp, Instagram, Facebook, Twitter
+🔖 Watch Later bookmarks
+💬 Comments with likes
+🌙 Dark / Light theme toggle
+🌐 English / Japanese language toggle
+📱 Fully responsive design
 
-- 🎬 YouTube video player + local file upload
-- 🔍 Live anime search in navbar
-- 🎠 Cinematic hero slider with Ken Burns effect
-- 🏷️ Genre filtering with live counts
-- 📊 Rankings with tabs (Top Airing, Latest, Completed, Trending)
-- ❤️ Favorites with heart burst animation
-- 👍 Like / Dislike system
-- 🔗 Share to WhatsApp, Instagram, Facebook, Twitter
-- 🔖 Watch Later bookmarks
-- 💬 Comments with likes
-- 🌙 Dark / Light theme toggle
-- 🌐 English / Japanese language toggle
-- 📱 Fully responsive design
+🔧 Dependencies
+bashnpm install react-router-dom lucide-react react-toastify
+📸 Pages
+PageRouteDescriptionHome/Browse & discover animeWatch/watch/:idStream episodesAdmin/adminManage content
+👤 Author
+Built by Yash Lakra with ❤️
 
-## 🔧 Dependencies
-```bash
-npm install react-router-dom lucide-react react-toastify
-```
-
-## 📸 Pages
-
-| Page | Route | Description |
-|------|-------|-------------|
-| Home | `/` | Browse & discover anime |
-| Watch | `/watch/:id` | Stream episodes |
-| Admin | `/admin` | Manage content |
-
-## 👤 Author
-
-Built by **[Yash Lakra]**
+Made with React • Deployed on Vercel
